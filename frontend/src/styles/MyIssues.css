@@ -1,0 +1,48 @@
+.my-issues-container {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.issues-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.issues-table th {
+  background: #0a3b63;
+  color: white;
+  padding: 10px;
+}
+
+.issues-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.issue-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.status-badge {
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 600;
+}
+
+.status-badge.pending {
+  background: orange;
+}
+
+.status-badge.in\ progress {
+  background: blue;
+}
+
+.status-badge.resolved {
+  background: green;
+}

@@ -1,0 +1,105 @@
+/* ===========================
+   PRO SIDEBAR MAIN
+=========================== */
+.pro-sidebar {
+  width: 240px;
+  background: #002b5b;
+  height: 100vh;
+  color: white;
+  position: fixed;
+  left: 0;
+  top: 0;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.pro-sidebar.collapsed {
+  width: 80px;
+}
+
+/* ===========================
+   HEADER + TOGGLE BUTTON
+=========================== */
+.sidebar-header {
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sidebar-brand {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.toggle-btn {
+  font-size: 20px;
+  cursor: pointer;
+  color: white;
+}
+
+/* ===========================
+   MENU LIST
+=========================== */
+.sidebar-menu {
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+  flex: 1;
+}
+
+.sidebar-menu li {
+  margin: 10px 0;
+}
+
+.sidebar-menu li a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #e0e0e0;
+  padding: 12px 20px;
+  border-radius: 8px;
+  transition: 0.2s ease;
+  font-size: 16px;
+}
+
+/* Hover */
+.sidebar-menu li a:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Active */
+.sidebar-menu li.active a {
+  background: #1a8cff;
+  color: white;
+}
+
+/* ===========================
+   LOGOUT BUTTON
+=========================== */
+.sidebar-logout-box {
+  padding: 15px 20px;
+}
+
+.sidebar-logout-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff4d4d;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+.sidebar-logout-btn:hover {
+  background: #d93636;
+}

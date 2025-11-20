@@ -1,0 +1,93 @@
+/* ============================================================
+   SOLVED ISSUES PAGE – CLEAN PREMIUM UI
+============================================================ */
+
+/* Wrapper layout fix */
+.dept-solved-container {
+  margin-left: 250px;     /* same as sidebar width */
+  margin-top: 80px;       /* same as topbar height */
+  padding: 20px;
+  min-height: 100vh;
+  background: #f4f6f9;
+}
+
+/* Page Title */
+.solved-title {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #002b5b;
+}
+
+/* Solved table */
+.solved-table {
+  width: 100%;
+  background: white;
+  border-radius: 12px;
+  border-collapse: collapse;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.solved-table thead {
+  background: #eef3f8;
+}
+
+.solved-table th {
+  padding: 14px;
+  font-size: 15px;
+  text-align: left;
+  font-weight: 600;
+  color: #333;
+  border-bottom: 1px solid #dfe5ec;
+}
+
+.solved-table td {
+  padding: 14px;
+  font-size: 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+}
+
+/* Hover row */
+.solved-table tbody tr:hover {
+  background: rgba(0, 122, 255, 0.05);
+}
+
+/* Priority badges */
+.priority-low {
+  background: #8bc34a33;
+  color: #4caf50;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.priority-medium {
+  background: #ffeb3b33;
+  color: #c5a100;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.priority-high {
+  background: #ff525233;
+  color: #e53935;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Status badge */
+.status-resolved {
+  background: #4caf5033;
+  color: #2e7d32;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}

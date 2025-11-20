@@ -1,0 +1,120 @@
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f2f4f8;
+  padding: 20px;
+}
+
+/* CARD WITH BACKGROUND IMAGE */
+.signup-card {
+  width: 450px;
+  padding: 35px;
+  border-radius: 20px;
+  background: url("/bg.png") no-repeat center center;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+/* GLASS WHITE LAYER */
+.signup-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.signup-card h2,
+.signup-card p,
+.signup-card form {
+  position: relative; /* So text stays above blur layer */
+  z-index: 2;
+}
+
+.signup-card h2 {
+  font-size: 26px;
+  margin-bottom: 5px;
+  color: #222;
+}
+
+.signup-card p {
+  color: #555;
+  margin-bottom: 22px;
+}
+
+/* Input fields */
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 14px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d1d1;
+  border-radius: 10px;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(4px);
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #3b82f6;
+  background: rgba(255, 255, 255, 0.85);
+}
+
+/* Side-by-side password row */
+.input-row {
+  display: flex;
+  gap: 12px;
+}
+
+/* Button */
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.signup-btn:hover {
+  background: #2563eb;
+}
+
+/* Login link */
+.login-link {
+  text-align: center;
+  margin-top: 18px;
+  color: #444;
+}
+
+.login-link span {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Smooth fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}

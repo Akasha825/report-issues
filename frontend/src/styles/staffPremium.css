@@ -1,0 +1,152 @@
+/* WRAPPER */
+.staff-premium-wrapper {
+  display: flex;
+  background: #f1f4f9;
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* MAIN */
+.premium-main {
+  flex: 1;
+  padding: 35px;
+  animation: fadeIn 0.5s ease;
+}
+
+.premium-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.premium-main {
+  margin-left: 250px;
+  /* same width as sidebar */
+  padding: 30px;
+  width: calc(100% - 250px);
+  min-height: 100vh;
+}
+
+
+/* CARDS */
+.premium-cards {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.premium-card {
+  flex: 1;
+  padding: 25px;
+  border-radius: 18px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.15);
+  animation: slideUp 0.4s ease;
+}
+
+.pending-card {
+  background: linear-gradient(135deg, #ff8d42, #ff5e00);
+}
+
+.solved-card {
+  background: linear-gradient(135deg, #3ecf8e, #1e9f63);
+}
+
+.card-icon {
+  opacity: 0.85;
+}
+
+.premium-card h2 {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.premium-card p {
+  font-size: 15px;
+  opacity: 0.9;
+}
+
+
+/* TABS */
+.premium-tabs {
+  display: flex;
+  gap: 15px;
+  margin: 15px 0 20px;
+}
+
+.tab {
+  padding: 10px 18px;
+  border-radius: 20px;
+  border: none;
+  background: #d9d9d9;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.tab.active {
+  background: #4b7be5;
+  color: white;
+  box-shadow: 0px 5px 15px rgba(75, 123, 229, 0.4);
+}
+
+
+/* TABLE */
+.premium-table-container {
+  width: 100%;
+}
+
+.premium-table {
+  width: 100%;
+  border-collapse: collapse;
+  overflow: hidden;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}
+
+.premium-table th {
+  background: #333;
+  color: white;
+  padding: 14px;
+  font-size: 15px;
+}
+
+.premium-table td {
+  padding: 12px;
+  font-size: 14px;
+  border-bottom: 1px solid #e9e9e9;
+}
+
+.premium-table tr:hover {
+  background: #f6f9ff;
+}
+
+
+/* ANIMATIONS */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
