@@ -1,0 +1,23 @@
+body {
+  background-color: #f4f6f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+  background-color: #fff;
+}
+
+.table th {
+  background-color: #007bff !important;
+  color: #fff;
+  text-transform: uppercase;
+}
+
+.table td img {
+  border: 2px solid #eee;
+}
+
+footer {
+  font-size: 14px;
+  color: #666;
+}
